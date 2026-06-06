@@ -554,6 +554,9 @@
             "remote_compaction_v2": {
               "type": "boolean"
             },
+            "remote_connections": {
+              "type": "boolean"
+            },
             "remote_control": {
               "type": "boolean"
             },
@@ -4678,6 +4681,9 @@
           "type": "boolean"
         },
         "remote_compaction_v2": {
+          "type": "boolean"
+        },
+        "remote_connections": {
           "type": "boolean"
         },
         "remote_control": {
