@@ -249,6 +249,8 @@ pub enum Feature {
     /// Enable collaboration modes (Plan, Default).
     /// Kept for config backward compatibility; behavior is always collaboration-modes-enabled.
     CollaborationModes,
+    /// Enable desktop remote connection feature-state advertising.
+    RemoteConnections,
     /// Removed compatibility flag for the deleted remote control feature.
     RemoteControl,
     /// Removed compatibility flag retained as a no-op so old wrappers can
@@ -440,6 +442,7 @@ impl Features {
                 "remote_control" => {
                     continue;
                 }
+                "remote_connections" => {}
                 "apply_patch_freeform" => {
                     continue;
                 }
@@ -1177,6 +1180,12 @@ pub const FEATURES: &[FeatureSpec] = &[
     FeatureSpec {
         id: Feature::RealtimeConversation,
         key: "realtime_conversation",
+        stage: Stage::UnderDevelopment,
+        default_enabled: false,
+    },
+    FeatureSpec {
+        id: Feature::RemoteConnections,
+        key: "remote_connections",
         stage: Stage::UnderDevelopment,
         default_enabled: false,
     },
